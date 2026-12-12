@@ -24,7 +24,6 @@ CodeOfCraft/WorldDL
 CoozillaX/PlayerBridge
 copper-lamp/BSChat
 copper-lamp/Dear-OreUI
-copper-lamp/LitematicaBE
 CoralFans-Dev/CFSP
 CoralFans-Dev/CoralFans
 CoralFans-Dev/CoralMap
@@ -44,6 +43,7 @@ Eragon327/LazyBedrockBreaker2
 Eragon327/NeuroDragon
 Eragon327/OreUIGuard
 FeixiangTMC/Stipuleroo
+GamingPrince76/Levi-Freecam
 GeneralUniversal/EnchantX
 GlacieTeam/AntiXray
 GlacieTeam/Glacie
@@ -103,6 +103,7 @@ LiteLDev/MoreDimensions
 LL-LSE-Lab/MelonRind
 loitietu/LOICollectionA
 Long-Zixuan/Enchanted-Golden-Apple-Crafting-LeviLamina
+Long-Zixuan/SophisticatedBackpacks-LeviLamina-Release
 Long-Zixuan/Twilightforest-LeviLamina
 LordBombardir/LLPlaceholderApi
 LordBombardir/LLPowerRanks
@@ -136,6 +137,7 @@ MiracleForest/LL-ScalePersistenceFix
 MiracleForest/LL-UniteBan
 MiracleForest/LSE_Waila
 MiracleForest/NaturesLodestone
+MOJANG-dream/Genshin-Instruments-bedrock
 MorningLightTW/XboxLiveOnBDS
 mrmagic2020/MForceAchievements
 mrmagic2020/MWelcome
@@ -196,6 +198,7 @@ ShrBox/ResourcePackEncryption
 Shulker-Studio/InventoryBackup
 Shulker-Studio/Shop
 Shulker-Studio/STweaks
+Shisizhou0706/LitematicaBE
 SkyEye-FAST/offer-flowers-faster-bedrock
 SnakyWarrior/Bedrock-Splitscreen
 SnakyWarrior/SplitScreenMod
@@ -203,6 +206,8 @@ sunxiaochuan2231/EnchantForge
 superx101/CALL
 SurvivalApparatusCommunication/BedrockBugFixes
 TelluriumDev/BanExplosion
+Thakurlavish0/Java-tick-command
+Thakurlavish0/UraniumClient
 theaddonn/Do-A-Barrel-Roll-Bedrock
 Timiya-re/LL3_Mine2
 troveminecraft/ShanHai
@@ -213,6 +218,7 @@ Unny984/Zoomidy
 Viablecobra/ViableVeinCapatitor-levi
 VincentZyuApps/levilamina-plugin-mclistener-ws-server
 wardenre/ModerationX
+wltbal7/Glow
 wo55555/OptiPiston
 wo55555/Playback
 wzyyyyyyy/LeviWineBridge
@@ -230,4 +236,7 @@ ZMBlocks/LL-BetterStop
 ZMBlocks/LL-FuckVanillaCmd
 ZMBlocks/LL-OrganicFertilizer
 ZMBlocks/LL-TpOfflinePlayer
-MOJANG-dream/Genshin-Instruments-bedrock
+Zxwmwmwm/Cosmix-LL-Android
+Zxwmwmwm/LeviRec-LL-Android
+Zxwmwmwm/Screen-Stretch-LL-Android
+Zxwmwmwm/ZxWorldoutline-LL-Android
